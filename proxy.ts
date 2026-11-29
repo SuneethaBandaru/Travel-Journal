@@ -3,7 +3,6 @@ import { NextResponse, type NextRequest } from "next/server";
 
 function isProtected(path: string) {
   return (
-    path === "/" ||
     path.startsWith("/posts/new") ||
     path.endsWith("/edit") ||
     path.startsWith("/my-posts") ||
